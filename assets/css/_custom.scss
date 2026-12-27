@@ -1,7 +1,7 @@
-/* Custom Card Styling - Minimalist White Theme */
+/* Custom Card Styling - Cool Dark Theme */
 .archive__card {
-    background: #ffffff;
-    border: 1px solid #eaecef;
+    background: #141a24;
+    border: 1px solid #263042;
     border-radius: 6px;
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
     overflow: hidden;
@@ -13,34 +13,34 @@
 
 .archive__card:hover {
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    border-color: #000;
+    box-shadow: 0 6px 20px rgba(122, 162, 247, 0.18);
+    border-color: #7aa2f7;
 }
 
 .archive__card-header {
-    background: #f8f9fa;
+    background: #182031;
     padding: 1rem;
     text-align: center;
-    color: #333;
+    color: #e6e9ef;
     min-height: 165px;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    border-bottom: 1px solid #eaecef;
+    border-bottom: 1px solid #263042;
 }
 
 .archive__card-header i {
     font-size: 1.8rem;
     margin-bottom: 0.5rem;
-    color: #333;
+    color: #7aa2f7;
 }
 
 .archive__card-header .archive__item-title {
     margin: 0;
     font-size: 0.75rem;
     /* kept the placard fix */
-    color: #333;
+    color: #e6e9ef;
     font-weight: 600;
     line-height: 1.35;
     overflow: hidden;
@@ -59,16 +59,16 @@
     justify-content: center;
     flex-grow: 1;
     flex-direction: column;
-    background: #fff;
+    background: #141a24;
 }
 
 /* Button Refinement - Red */
 .btn--danger,
 .btn,
 .btn--primary {
-    background-color: #d9534f !important;
+    background-color: #3b5bdb !important;
     color: #fff !important;
-    border: 1px solid #d9534f !important;
+    border: 1px solid #3b5bdb !important;
     padding: 0.4rem 0.9rem;
     border-radius: 4px;
     text-align: center;
@@ -83,10 +83,10 @@
 .btn--danger:hover,
 .btn:hover,
 .btn--primary:hover {
-    background-color: #c9302c !important;
+    background-color: #4c6ef5 !important;
     color: #fff !important;
-    border-color: #ac2925 !important;
-    box-shadow: 0 4px 12px rgba(217, 83, 79, 0.2);
+    border-color: #5c7cfa !important;
+    box-shadow: 0 4px 14px rgba(76, 110, 245, 0.35);
     transform: translateY(-1px);
 }
 
@@ -124,14 +124,14 @@
 /* Portfolio Single Page */
 .portfolio-header {
     margin-bottom: 2rem;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid #263042;
     padding-bottom: 1rem;
 }
 
 .portfolio-header .page__title {
     font-size: 2rem;
     margin-bottom: 0.5rem;
-    color: #333;
+    color: #e6e9ef;
 }
 
 .project-links {
@@ -147,7 +147,7 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(255, 255, 255, 0.95);
+    background: rgba(8, 11, 17, 0.92);
     /* Very light overlay */
     backdrop-filter: blur(2px);
     z-index: 9999;
@@ -161,9 +161,9 @@
 }
 
 .archive-modal__content {
-    background: #fff;
-    border: 1px solid #eee;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    background: #141a24;
+    border: 1px solid #263042;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
     border-radius: 8px;
     padding: 2rem;
     max-width: 800px;
@@ -171,7 +171,7 @@
     max-height: 85vh;
     overflow-y: auto;
     position: relative;
-    color: #333;
+    color: #d5dae3;
     text-align: left;
     /* Ensure text isn't centered incorrectly */
 }
@@ -190,7 +190,7 @@
 }
 
 .archive-modal__close:hover {
-    color: #000;
+    color: #fff;
 }
 
 /* Typography - Minimal & Clean */
@@ -201,11 +201,12 @@
     margin-bottom: 0.5rem;
     color: #000;
     letter-spacing: -0.5px;
+    color: #fff;
 }
 
 .archive-modal__subtitle {
     font-size: 1rem;
-    color: #666;
+    color: #9aa5b8;
     margin-bottom: 1.5rem;
     font-weight: 400;
 }
@@ -213,7 +214,7 @@
 .archive-modal__excerpt {
     font-size: 0.95rem;
     line-height: 1.6;
-    color: #444;
+    color: #c3cad6;
 }
 
 /* Ensure headings inside modal content are not huge */
@@ -223,14 +224,14 @@
     font-weight: 600;
     margin-top: 1.5rem;
     margin-bottom: 0.5rem;
-    color: #222;
+    color: #e6e9ef;
 }
 
 .archive-modal__content p {
     font-size: 0.95rem;
     margin-bottom: 1rem;
     line-height: 1.6;
-    color: #444;
+    color: #c3cad6;
 }
 
 .archive-modal__content ul,
@@ -244,23 +245,23 @@
 .archive-modal__links .btn {
     margin-top: 1.5rem;
     margin-right: 0.5rem;
-    border-color: #333;
-    color: #333;
+    border-color: #3b5bdb;
+    color: #fff;
 }
 
 .archive-modal__links .btn:hover {
-    background: #333;
+    background: #4c6ef5;
     color: #fff;
 }
 
 /* Category Section Headers (Site Wide) */
 .archive__subtitle {
     font-size: 1.4rem;
-    color: #222;
+    color: #e6e9ef;
     margin-top: 2rem;
     margin-bottom: 1rem;
     padding-bottom: 0.5rem;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid #263042;
     font-weight: 600;
 }
 
@@ -268,3 +269,44 @@
 body:has(.archive-modal.is-open) .masthead {
     display: none;
 }
+/* ---------- Dark theme: page chrome ---------- */
+body { background: #0d1117; }
+.masthead { background: rgba(13, 17, 23, 0.85); backdrop-filter: blur(8px); border-bottom: 1px solid #263042; }
+.masthead__menu-item a, .site-title { color: #e6e9ef !important; }
+.masthead__menu-item a:hover { color: #7aa2f7 !important; }
+.page__footer { background: #090c12; border-top: 1px solid #263042; }
+.page__content h2 { border-bottom-color: #263042; }
+
+/* Older pages carry light inline colours: map them onto the dark palette */
+[style*="background: #f8f9fa"], [style*="background: #f0f7fd"], [style*="background: #e8f4f8"],
+[style*="background: #fffcfc"], [style*="background: #eef2f5"] {
+    background: #141a24 !important;
+    color: #e6e9ef;
+}
+.notice--info[style] { border-color: #263042 !important; border-left-color: #7aa2f7 !important; box-shadow: none !important; }
+[style*="color: #6c757d"], [style*="color: #777"], [style*="color: #666"] { color: #9aa5b8 !important; }
+[style*="color: #333"], [style*="color: #444"], [style*="color: #555"] { color: #e6e9ef !important; }
+[style*="border-bottom: 1px solid #eaeaea"], [style*="border-top: 1px solid #eaeaea"] { border-color: #263042 !important; }
+
+/* ---------- Home: currently working on ---------- */
+.now-card {
+    margin-top: 2em;
+    padding: 1.6em 1.8em;
+    border: 1px solid #263042;
+    border-radius: 12px;
+    background: radial-gradient(120% 140% at 0% 0%, rgba(122, 162, 247, 0.16), transparent 55%), #121825;
+}
+.now-card__eyebrow {
+    font-size: 0.72em; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: #7aa2f7;
+    display: inline-flex; align-items: center; gap: 0.5em;
+}
+.now-card__eyebrow::before {
+    content: ""; width: 8px; height: 8px; border-radius: 50%; background: #3ddc97; box-shadow: 0 0 0 4px rgba(61, 220, 151, 0.18);
+}
+.now-card__title { margin: 0.5em 0 0.3em; font-size: 1.35em; color: #fff; }
+.now-card__text { margin: 0 0 1.1em; color: #b9c2d0; font-size: 0.95em; max-width: 62ch; }
+.now-card__links { display: flex; flex-wrap: wrap; gap: 0.6em; }
+.now-card__links .btn--ghost {
+    background: transparent !important; border: 1px solid #3b4a66 !important; color: #c9d5ec !important; box-shadow: none;
+}
+.now-card__links .btn--ghost:hover { border-color: #7aa2f7 !important; color: #fff !important; }

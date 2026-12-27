@@ -5,6 +5,17 @@ search: false
 
 @charset "utf-8";
 
+/* Cool dark palette (the dark skin's variables are !default) */
+$background-color: #0d1117;
+$text-color: #e6e9ef;
+$primary-color: #7aa2f7;
+$border-color: #263042;
+$footer-background-color: #090c12;
+$link-color: #8fb4ff;
+$link-color-hover: #b9cfff;
+$link-color-visited: #8fb4ff;
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 @import "custom";
+@import "portfolio"; // site cards, buttons and dark theme
