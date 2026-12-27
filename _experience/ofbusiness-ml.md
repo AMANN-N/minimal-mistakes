@@ -19,7 +19,7 @@ github: ""
   </div>
   <div>
     <span style="color: #6c757d; font-size: 0.9em; text-transform: uppercase; letter-spacing: 1px;">Dates</span><br>
-    <strong>July 2024 - Present</strong>
+    <strong>July 2024 - April 2026</strong>
   </div>
 </div>
 
